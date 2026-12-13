@@ -100,5 +100,12 @@ Some pages use symbolic watermarks and necessary access audits, recording accoun
 
 The service is not directed to people under 18; parental permission does not replace the adult requirement. Contact us if a minor uses the service or their data is received in error so that we can investigate and act lawfully. Age or eligibility limits do not cancel data rights or authorize arbitrary deletion of existing history.
 
+Supplement on watermark country or region
+Published December 13, 2026
+
+The app can read the country or region in your device settings to preselect an option. You can choose a different region when you register or when an existing account first asks you to confirm it. We save the two-letter region code and the time of confirmation to your account only after you confirm. If the app cannot read a usable region, you can still register or sign in and use a neutral watermark. We do not use IP addresses or Location Services to infer your country or region for this watermark field.
+
+We use the region code to generate content protection watermarks, investigate unusual distribution, and trace authorized accounts. The code does not change your core watermark identifier or how we trace older watermarks. We retain any region already saved. App versions with the first-confirmation flow save the region once. You can view it in your account. To request correction or deletion, use the process in section 15 of this policy. We keep this field while needed to protect content associated with your account and handle account-linked records under this policy when you delete your account.
+
 17. Updates and versions
 We will notify you of material changes to purposes, data categories, recipients, processing locations or rights, and seek further confirmation where required by law. You can contact our privacy email to ask which version you accepted.
