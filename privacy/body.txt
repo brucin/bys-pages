@@ -1,6 +1,8 @@
 # Privacy Policy
 
-In effect | Effective from public publication on 2026-12-20
+1.1.1-privacy-20261221.1
+
+This version takes effect upon formal public publication.
 
 1. Scope and controller
 Shanghai Bailuxing Data Technology Co., Ltd. operates Bailu Hub. This policy covers Bailu Hub 1.1.0 on iPhone and iPad and the official website services described below. Our registered address is Room 504-15, No. 1388 Shuidian Road, Hongkou District, Shanghai 200434, China. Send privacy requests to contact@bailuhub.com. Our privacy team handles them under the oversight of the company principal.
@@ -41,7 +43,7 @@ Human-presence and pose detection use Apple Vision on the device. Gesture contro
 Relevant functions request iOS camera permission, which can be withdrawn in Settings. Without it, visual recognition is unavailable; supported touch controls remain an alternative. Images you choose to send are separate submissions, so local recognition does not mean that attachments can never be uploaded.
 
 7. Speech input and prepared audio
-Mandarin, Cantonese and English speech input needs microphone and speech-recognition permissions and prefers available on-device recognition. Apple online speech fallback is off by default; audio may be sent to Apple only when you separately allow it and the system supports it. You can instead use available local recognition, touch or text. Apple’s system notice and privacy information govern its online processing; it is not represented as confined to Shanghai or mainland China.
+Speech input in Mandarin, Cantonese, English, French, German, Spanish and Japanese requires microphone and speech-recognition permissions and prefers available on-device recognition. Apple online speech fallback is off by default; audio may be sent to Apple only when you separately allow it and the system supports it. You can instead use available local recognition, touch or text. Apple’s system notice and privacy information govern its online processing; it is not represented as confined to Shanghai or mainland China.
 
 Training-command audio is processed in memory without creating a recording file in that flow. Chat speech becomes text, and ending push-to-talk may send it; sent text is handled as chat data. Withdrawing permission stops subsequent input but does not erase text already sent.
 
